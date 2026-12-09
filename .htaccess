@@ -1,0 +1,9 @@
+# Hostinger deploys the whole repository into public_html.
+# Serve the website from site/ at the domain root, without /site/ in the address.
+# Anything outside site/ (docs, data, tools, README) is not reachable: it maps to a missing path in site/.
+Options -Indexes
+DirectoryIndex index.html
+
+RewriteEngine On
+RewriteCond %{REQUEST_URI} !^/site/
+RewriteRule ^(.*)$ /site/$1 [L]
