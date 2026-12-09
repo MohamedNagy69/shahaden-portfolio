@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# build cache stamps for video poster frames
+*.jpg.t
+.DS_Store
+Thumbs.db

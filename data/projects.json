@@ -1,0 +1,1987 @@
+{
+ "_about": "Curated project manifest. The site is generated from this file by tools/build.py. Asset refs: 'local:<time>' = SN/WhatsApp Image 2026-12-08 at <time>.jpeg | 'pdf:<name>' = SN/_pdf-extract/<name>.png (extracted from 'book cover.pdf') | 'bh:<folder>/<NN>' = SN/_behance-source/<folder>/<NN>_*.  Originals are never modified; optimized copies are written to site/media/.",
+ "designer": {
+  "name": "Shahaden Ali",
+  "full_name": "Shahaden Magdy Mohamed Ali",
+  "location": "Cairo, Egypt",
+  "role": "Graphic Designer & 3D Storyteller",
+  "since": 2021,
+  "education": "Arab Open University",
+  "tools": [
+   "Blender",
+   "Adobe Photoshop",
+   "Adobe Illustrator",
+   "Adobe After Effects"
+  ],
+  "contact": {
+   "email": "shahadensli@gmail.com",
+   "email_note": "As listed on the Behance profile (12/2026). The CV Motion project shows shahadenali3@gmail.com — confirm which is current.",
+   "phone": "+20 128 099 9965",
+   "behance": "https://www.behance.net/shahadenali",
+   "instagram": "https://www.instagram.com/shahadenali"
+  }
+ },
+ "disciplines": [
+  {
+   "id": "motion",
+   "label": "3D & Motion",
+   "blurb": "Characters and worlds in Blender; titles, kinetic type and explainers in After Effects."
+  },
+  {
+   "id": "identity",
+   "label": "Brand Identity",
+   "blurb": "Complete systems — from strategy and mark to stationery and mockups."
+  },
+  {
+   "id": "key-art",
+   "label": "Key Art & Advertising",
+   "blurb": "Posters, OOH and social that carry one story across formats."
+  },
+  {
+   "id": "editorial",
+   "label": "Editorial & Print",
+   "blurb": "Covers, art books, brochures and printed collateral."
+  },
+  {
+   "id": "ui",
+   "label": "Game & UI Design",
+   "blurb": "Mobile game interfaces — brief, personas, UI kit, screens and wireframes."
+  }
+ ],
+ "projects": [
+  {
+   "id": "the-night-knight",
+   "number": "01",
+   "title": "The Night Knight",
+   "subtitle": "3D animated short — film, key art & campaign",
+   "year": "2026",
+   "tier": "A",
+   "featured": true,
+   "disciplines": [
+    "motion",
+    "key-art",
+    "editorial"
+   ],
+   "tools": [
+    "Blender",
+    "Photoshop",
+    "Illustrator"
+   ],
+   "credits": [
+    [
+     "Directed by",
+     "Shahaden Magdy Mohamed Ali"
+    ],
+    [
+     "Supervised by",
+     "Dr. Amr Gad & Dr. Nermeen Haleem"
+    ],
+    [
+     "Presented by",
+     "Arab Open University"
+    ]
+   ],
+   "tagline": "From darkness, courage rises.",
+   "intro": "A medieval fable about grief and courage. Layl, an orphan, flees into a forest after a bully breaks the wooden sword his late father left him — and falls into a cave where the legendary dragon turns out to be gentle. The theme, in the designer's words: don't judge anything by its appearance.",
+   "facts": [
+    [
+     "Format",
+     "3D animated short"
+    ],
+    [
+     "Release",
+     "June 2026"
+    ],
+    [
+     "Deliverables",
+     "Characters · environments · storyboard · title logo · teaser & release posters · social · merch · art book"
+    ]
+   ],
+   "sources": [
+    "Local: 13 poster exports (WhatsApp JPEG)",
+    "Local: book cover.pdf — 53-page art book (Illustrator export)",
+    "Local: graduation-project campaign deck (PDF, 15 pages, June 2026)",
+    "Local: teaser, title animation and end-credits videos (WhatsApp, Dec 2026)"
+   ],
+   "accent": "#5b6cff",
+   "cover": "local:12.02.33 PM",
+   "card": [
+    "local:12.01.37 PM (1)",
+    "local:12.02.41 PM (1)",
+    "local:12.02.46 PM"
+   ],
+   "hero_portrait": "local:12.02.41 PM (1)",
+   "sections": [
+    {
+     "title": "Release key art",
+     "note": "One composition, three aspect ratios: A-series portrait, landscape and 1:1 social.",
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "local:12.01.37 PM (1)",
+       "alt": "Release poster, landscape: Layl holds his wooden sword in a moonlit forest under the Night Knight blackletter title."
+      }
+     ]
+    },
+    {
+     "layout": "row",
+     "assets": [
+      {
+       "ref": "local:12.01.36 PM",
+       "alt": "Release poster, portrait: Layl alone in the blue forest, clutching the wooden sword."
+      },
+      {
+       "ref": "local:12.01.37 PM",
+       "alt": "Release poster, portrait: Layl looks up at the dragon's head emerging from the cave wall."
+      }
+     ]
+    },
+    {
+     "layout": "grid",
+     "cols": 2,
+     "assets": [
+      {
+       "ref": "local:12.01.37 PM (2)",
+       "alt": "Landscape poster: the winged dragon faces Layl among glowing crystals."
+      },
+      {
+       "ref": "local:12.01.37 PM (3)",
+       "alt": "Landscape poster: Layl and the dragon face each other across the dark cave."
+      },
+      {
+       "ref": "local:12.01.37 PM (4)",
+       "alt": "Square social poster: Layl runs through the crystal cave past a looming figure."
+      },
+      {
+       "ref": "local:12.01.37 PM (5)",
+       "alt": "Square social poster: Layl falls through the cave opening."
+      }
+     ]
+    },
+    {
+     "layout": "grid",
+     "cols": 3,
+     "assets": [
+      {
+       "ref": "x2:graduation/p08_social-1",
+       "alt": "Release social post: Layl in the night forest holding his wooden sword, “From darkness, courage rises”."
+      },
+      {
+       "ref": "x2:graduation/p08_social-2",
+       "alt": "Release social post: Layl and the dragon face to face across the crystal cave."
+      },
+      {
+       "ref": "x2:graduation/p08_social-3",
+       "alt": "Release social post: the dragon beside Layl, crystals glowing in the cave."
+      }
+     ]
+    },
+    {
+     "layout": "row",
+     "assets": [
+      {
+       "ref": "x2:graduation/p07_indoor-2",
+       "alt": "Indoor release poster: the dragon and Layl in the cave, title above."
+      },
+      {
+       "ref": "x2:graduation/p13_rollup",
+       "alt": "Roll-up banner for the release: Layl with his sword in the night forest."
+      }
+     ]
+    },
+    {
+     "title": "Teaser campaign — Coming soon",
+     "note": "Three teasers that withhold the characters: the cave mouth, the dragon's eye reflecting the sword, and the sword itself.",
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "local:12.02.33 PM",
+       "alt": "Teaser, landscape: a dragon's yellow eye with the wooden sword reflected in its slit pupil."
+      }
+     ]
+    },
+    {
+     "layout": "row",
+     "assets": [
+      {
+       "ref": "local:12.02.41 PM (1)",
+       "alt": "Teaser, portrait: the dragon's eye and sword reflection, 'Coming soon'."
+      },
+      {
+       "ref": "local:12.02.32 PM",
+       "alt": "Teaser, portrait: the cave tunnel opening onto night sky, 'Coming soon'."
+      }
+     ]
+    },
+    {
+     "layout": "grid",
+     "cols": 3,
+     "assets": [
+      {
+       "ref": "local:12.02.41 PM",
+       "alt": "Square teaser: dragon eye with the line 'From darkness, courage rises'."
+      },
+      {
+       "ref": "local:12.02.46 PM",
+       "alt": "Square teaser: a hand raises the wooden sword against a starry blue sky."
+      },
+      {
+       "ref": "local:12.02.21 PM",
+       "alt": "Landscape teaser: the cave tunnel with the title and 'Coming soon'."
+      }
+     ]
+    },
+    {
+     "layout": "row",
+     "assets": [
+      {
+       "ref": "new:ثصثص.jpeg",
+       "alt": "Teaser social post: the cave mouth with “From darkness, courage rises” and “Coming soon”."
+      },
+      {
+       "ref": "new:WhatsApp Image 2026-12-09 at 8.14.49 AM.jpeg",
+       "alt": "The teaser posts shown as an Instagram feed and carousel on a phone mockup."
+      }
+     ]
+    },
+    {
+     "title": "Building the world",
+     "note": "Each environment starts as a hand sketch and ends as a lit Blender scene.",
+     "layout": "pairs",
+     "assets": [
+      {
+       "ref": "pdf:p31_bg-orphanage-sketch",
+       "alt": "Perspective sketch of the orphanage corridor.",
+       "label": "Sketch"
+      },
+      {
+       "ref": "pdf:p31_bg-orphanage-render",
+       "alt": "3D render of the orphanage corridor with barred windows.",
+       "label": "Render"
+      },
+      {
+       "ref": "pdf:p32_bg-village-sketch",
+       "alt": "Coloured pencil sketch of the castle seen between two trees.",
+       "label": "Sketch"
+      },
+      {
+       "ref": "pdf:p32_bg-village-render",
+       "alt": "3D render of the village castle on a green hill framed by trees.",
+       "label": "Render"
+      },
+      {
+       "ref": "pdf:p33_bg-forest-sketch",
+       "alt": "Line sketch of the forest at night.",
+       "label": "Sketch"
+      },
+      {
+       "ref": "pdf:p33_bg-forest-render",
+       "alt": "3D render of the forest clearing at dusk.",
+       "label": "Render"
+      },
+      {
+       "ref": "pdf:p35_bg-lake-sketch",
+       "alt": "Pencil sketch of the underground lake ringed with crystals.",
+       "label": "Sketch"
+      },
+      {
+       "ref": "pdf:p35_bg-lake-render",
+       "alt": "3D render of the crystal cave and its lake.",
+       "label": "Render"
+      }
+     ]
+    },
+    {
+     "layout": "pairs",
+     "assets": [
+      {
+       "ref": "pdf:p34_bg-cave-sketch",
+       "alt": "Sketch of the dragon's cave interior.",
+       "label": "Sketch"
+      },
+      {
+       "ref": "pdf:p34_bg-cave-render",
+       "alt": "3D render of the cave tunnel opening to the night sky.",
+       "label": "Render"
+      }
+     ]
+    },
+    {
+     "title": "Layl — the orphan boy",
+     "note": "Stylized 3D with smooth-shaded, low-poly geometry and flat colour blocking, built for animation-friendly rigging.",
+     "layout": "turnaround",
+     "assets": [
+      {
+       "ref": "pdf:p12_layl-hero",
+       "alt": "Layl in his hero pose, front view, from the art book."
+      },
+      {
+       "ref": "pdf:p13_layl-turn-1",
+       "alt": "Layl model sheet, front view."
+      },
+      {
+       "ref": "pdf:p13_layl-turn-2",
+       "alt": "Layl model sheet, three-quarter view."
+      },
+      {
+       "ref": "pdf:p13_layl-turn-3",
+       "alt": "Layl model sheet, side view."
+      },
+      {
+       "ref": "pdf:p13_layl-turn-4",
+       "alt": "Layl model sheet, back view."
+      },
+      {
+       "ref": "pdf:p13_layl-wire",
+       "alt": "Layl wireframe topology."
+      }
+     ]
+    },
+    {
+     "layout": "full",
+     "paper": true,
+     "assets": [
+      {
+       "ref": "pdf:p14_layl-sketches",
+       "alt": "Pencil sketches of Layl: costume turnaround and a sheet of facial expressions."
+      }
+     ]
+    },
+    {
+     "title": "The dragon",
+     "note": "Feared by the village, gentle in the cave.",
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "pdf:p17_dragon-side",
+       "alt": "Dragon model, side view with tail extended."
+      }
+     ]
+    },
+    {
+     "layout": "row",
+     "assets": [
+      {
+       "ref": "pdf:p15_dragon-hero",
+       "alt": "The dragon, hero render from the art book."
+      },
+      {
+       "ref": "pdf:p16_dragon-front-a",
+       "alt": "The dragon, front view (A)."
+      },
+      {
+       "ref": "pdf:p16_dragon-front-b",
+       "alt": "The dragon, front view (B)."
+      }
+     ]
+    },
+    {
+     "layout": "grid",
+     "cols": 2,
+     "assets": [
+      {
+       "ref": "pdf:p17_dragon-top",
+       "alt": "Dragon model, top view with wings spread."
+      },
+      {
+       "ref": "pdf:p18_dragon-wire-front",
+       "alt": "Dragon wireframe, front view."
+      },
+      {
+       "ref": "pdf:p18_dragon-wire-side",
+       "alt": "Dragon wireframe, side view."
+      },
+      {
+       "ref": "pdf:p18_dragon-wire-top",
+       "alt": "Dragon wireframe, top view."
+      }
+     ]
+    },
+    {
+     "layout": "full",
+     "paper": true,
+     "assets": [
+      {
+       "ref": "pdf:p19_dragon-sketches",
+       "alt": "Dragon concept sketches, one coloured in blue."
+      }
+     ]
+    },
+    {
+     "title": "Storyboard",
+     "note": "Seven boards with scene, shot size and camera direction for every frame.",
+     "layout": "grid",
+     "cols": 2,
+     "paper": true,
+     "assets": [
+      {
+       "ref": "pdf:p21_storyboard-1",
+       "alt": "Storyboard sheet 1: the orphanage."
+      },
+      {
+       "ref": "pdf:p22_storyboard-2",
+       "alt": "Storyboard sheet 2: the sword is broken."
+      },
+      {
+       "ref": "pdf:p23_storyboard-3",
+       "alt": "Storyboard sheet 3: Layl runs into the forest."
+      },
+      {
+       "ref": "pdf:p24_storyboard-4",
+       "alt": "Storyboard sheet 4: the fall into the cave."
+      },
+      {
+       "ref": "pdf:p25_storyboard-5",
+       "alt": "Storyboard sheet 5: the crystal lake and the dragon's shadow."
+      },
+      {
+       "ref": "pdf:p26_storyboard-6",
+       "alt": "Storyboard sheet 6: the dragon reveals itself."
+      },
+      {
+       "ref": "pdf:p27_storyboard-7",
+       "alt": "Storyboard sheet 7: the apple and the smile."
+      }
+     ]
+    },
+    {
+     "title": "Title, palette & props",
+     "layout": "grid",
+     "cols": 3,
+     "assets": [
+      {
+       "ref": "pdf:p00_title-logo",
+       "alt": "The Night Knight blackletter title logo in gold.",
+       "bg": "#0b0f24"
+      },
+      {
+       "ref": "pdf:p07_color-scheme",
+       "alt": "Colour scheme: night blues, earth browns, gold and forest greens."
+      },
+      {
+       "ref": "pdf:p29_props",
+       "alt": "3D props: the wooden sword and blue crystals."
+      }
+     ]
+    },
+    {
+     "title": "Merch",
+     "layout": "row",
+     "assets": [
+      {
+       "ref": "pdf:p49_merch-tshirt",
+       "alt": "Merchandise: blue T-shirt printed with 'From darkness, courage rises'.",
+       "bg": "#e9e6df"
+      },
+      {
+       "ref": "pdf:p49_merch-sword",
+       "alt": "The Night Knight wooden sword, merch render."
+      }
+     ],
+     "keep_row": true
+    },
+    {
+     "title": "The art book",
+     "note": "A 53-page production bible laid out on aged parchment.",
+     "layout": "grid",
+     "cols": 2,
+     "assets": [
+      {
+       "ref": "pdf:p00_cover-page",
+       "alt": "Art book cover with the gold title and credits."
+      },
+      {
+       "ref": "pdf:p52_closing",
+       "alt": "Art book closing spread: 'From darkness, courage rises.'"
+      }
+     ]
+    }
+   ],
+   "cover_pos": "50% 0%",
+   "videos": [
+    {
+     "slug": "teaser",
+     "label": "Teaser trailer",
+     "poster": 20
+    },
+    {
+     "slug": "title",
+     "label": "Title animation",
+     "poster": 10
+    },
+    {
+     "slug": "credits",
+     "label": "End credits",
+     "poster": 17
+    }
+   ]
+  },
+  {
+   "id": "ibn-tulun-mosque",
+   "number": "02",
+   "title": "Ibn Tulun Mosque",
+   "title_ar": "جامع ابن طولون",
+   "subtitle": "Bilingual visual identity for a Cairo landmark",
+   "year": "2026",
+   "tier": "A",
+   "featured": true,
+   "disciplines": [
+    "identity",
+    "editorial",
+    "key-art"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "tagline": "Where Abbasid heritage meets contemporary design.",
+   "slogan_ar": "في صمت التاريخ أثرٌ لا يُنسى",
+   "intro": "A visual identity for one of Egypt's oldest and largest mosques, built around its spiral minaret and pointed arches. The mark nests the minaret inside an arch; the system carries it through Arabic and English typography, an earth-and-sandstone palette, a pattern drawn from the arcade, stationery and digital touchpoints.",
+   "facts": [
+    [
+     "Values",
+     "Sustainability · Culture & Knowledge · Spirituality · Heritage · Authenticity"
+    ],
+    [
+     "Typefaces",
+     "Reem Kufi · Calibri"
+    ],
+    [
+     "Deliverables",
+     "Strategy · logo · safe area · colour · slogan · type · pattern · stationery · posters · mockups"
+    ],
+    [
+     "Commission",
+     "Not stated"
+    ]
+   ],
+   "sources": [
+    "Behance — published 2 Jul 2026"
+   ],
+   "behance": "https://www.behance.net/gallery/252061291/Ibn-Tulun-Mosque-brand-visual-identity",
+   "accent": "#8a5a32",
+   "cover": "bh:01-ibn-tulun-mosque-identity/01",
+   "card": [
+    "bh:01-ibn-tulun-mosque-identity/01",
+    "bh:01-ibn-tulun-mosque-identity/09",
+    "bh:01-ibn-tulun-mosque-identity/21"
+   ],
+   "hero_portrait": "bh:01-ibn-tulun-mosque-identity/01",
+   "rtl_sample": true,
+   "sections": [
+    {
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "bh:01-ibn-tulun-mosque-identity/01",
+       "alt": "Identity key visual: the bilingual logo over the mosque's arcade and spiral minaret."
+      }
+     ]
+    },
+    {
+     "title": "Strategy",
+     "note": "Vision, mission, SWOT, goals, values, personality and audiences — written in Arabic and English.",
+     "layout": "grid",
+     "cols": 2,
+     "assets": [
+      {
+       "ref": "bh:01-ibn-tulun-mosque-identity/02",
+       "alt": "Slide: What is Ibn Tulun Mosque? in Arabic and English."
+      },
+      {
+       "ref": "bh:01-ibn-tulun-mosque-identity/03",
+       "alt": "Slide: vision and mission."
+      },
+      {
+       "ref": "bh:01-ibn-tulun-mosque-identity/04",
+       "alt": "Slide: SWOT analysis."
+      },
+      {
+       "ref": "bh:01-ibn-tulun-mosque-identity/05",
+       "alt": "Slide: goals."
+      },
+      {
+       "ref": "bh:01-ibn-tulun-mosque-identity/06",
+       "alt": "Slide: brand core values and promises, each illustrated by an arch."
+      },
+      {
+       "ref": "bh:01-ibn-tulun-mosque-identity/07",
+       "alt": "Slide: brand image and personality with a photo mosaic."
+      },
+      {
+       "ref": "bh:01-ibn-tulun-mosque-identity/08",
+       "alt": "Slide: target groups."
+      }
+     ]
+    },
+    {
+     "title": "The mark",
+     "note": "Arch + minaret = the logo. Safe areas and misuse rules keep it intact.",
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "bh:01-ibn-tulun-mosque-identity/09",
+       "alt": "Logo concept: an arch plus the spiral minaret equals the mark."
+      }
+     ]
+    },
+    {
+     "layout": "grid",
+     "cols": 2,
+     "assets": [
+      {
+       "ref": "bh:01-ibn-tulun-mosque-identity/11",
+       "alt": "Logo lockups, vertical and horizontal."
+      },
+      {
+       "ref": "bh:01-ibn-tulun-mosque-identity/10",
+       "alt": "Safe-area construction grid for both lockups."
+      },
+      {
+       "ref": "bh:01-ibn-tulun-mosque-identity/12",
+       "alt": "Colour versions of the logo on earth-tone backgrounds."
+      },
+      {
+       "ref": "bh:01-ibn-tulun-mosque-identity/16",
+       "alt": "Incorrect logo usage examples."
+      }
+     ]
+    },
+    {
+     "title": "Voice, type & pattern",
+     "layout": "grid",
+     "cols": 3,
+     "assets": [
+      {
+       "ref": "bh:01-ibn-tulun-mosque-identity/13",
+       "alt": "Arabic slogan set in Kufi lettering."
+      },
+      {
+       "ref": "bh:01-ibn-tulun-mosque-identity/14",
+       "alt": "Typography: Calibri and Reem Kufi specimens."
+      },
+      {
+       "ref": "bh:01-ibn-tulun-mosque-identity/15",
+       "alt": "Patterns derived from the minaret's spiral stair and arcade."
+      }
+     ]
+    },
+    {
+     "title": "Stationery",
+     "layout": "grid",
+     "cols": 2,
+     "assets": [
+      {
+       "ref": "bh:01-ibn-tulun-mosque-identity/17",
+       "alt": "Business card, front and back."
+      },
+      {
+       "ref": "bh:01-ibn-tulun-mosque-identity/18",
+       "alt": "Letterhead."
+      },
+      {
+       "ref": "bh:01-ibn-tulun-mosque-identity/19",
+       "alt": "Presentation folder."
+      },
+      {
+       "ref": "bh:01-ibn-tulun-mosque-identity/20",
+       "alt": "Envelope with dieline."
+      }
+     ]
+    },
+    {
+     "title": "In the world",
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "bh:01-ibn-tulun-mosque-identity/21",
+       "alt": "Posters framing the minaret through the arcade, with the Arabic slogan."
+      },
+      {
+       "ref": "bh:01-ibn-tulun-mosque-identity/22",
+       "alt": "Mockups: website, mobile, business cards, social post, stationery set and folder."
+      }
+     ]
+    },
+    {
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "bh:01-ibn-tulun-mosque-identity/23",
+       "alt": "Ibn Tulun Mosque identity: closing \"Thanks\" slide."
+      }
+     ]
+    },
+    {
+     "title": "Behance cover",
+     "note": "The project thumbnail as it appears on Behance.",
+     "layout": "narrow",
+     "assets": [
+      {
+       "ref": "bh:01-ibn-tulun-mosque-identity/00",
+       "alt": "Ibn Tulun Mosque identity: Behance project thumbnail."
+      }
+     ]
+    }
+   ],
+   "cover_pos": "74% 40%",
+   "videos": [
+    {
+     "slug": "",
+     "label": "Promo film",
+     "poster": 2
+    }
+   ]
+  },
+  {
+   "id": "lave",
+   "number": "03",
+   "title": "Lave",
+   "subtitle": "Clean-beauty identity, packaging & campaign",
+   "year": "2025",
+   "tier": "A",
+   "featured": true,
+   "disciplines": [
+    "identity",
+    "key-art",
+    "editorial"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "tagline": "Radiance from nature.",
+   "intro": "A cosmetics brand focused on clean beauty. The script wordmark folds a lavender sprig into its 'v'; a lavender-on-stone product world then runs through indoor and outdoor posters, a roll-up, a face-shaped die-cut brochure, social posts, an interactive bus-shelter ad and giveaway packaging.",
+   "facts": [
+    [
+     "Brand line",
+     "Elevate your beauty"
+    ],
+    [
+     "Deliverables",
+     "Logo · posters · roll-up · die-cut brochure · social · interactive ad · packaging"
+    ],
+    [
+     "Commission",
+     "Not stated"
+    ]
+   ],
+   "sources": [
+    "Behance — published 21 Sep 2025"
+   ],
+   "behance": "https://www.behance.net/gallery/235048103/Lave-visual-identity",
+   "accent": "#7b5fb5",
+   "cover": "bh:06-lave-identity/07",
+   "card": [
+    "bh:06-lave-identity/07",
+    "bh:06-lave-identity/41",
+    "bh:06-lave-identity/26"
+   ],
+   "hero_portrait": "bh:06-lave-identity/14",
+   "sections": [
+    {
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "bh:06-lave-identity/01",
+       "alt": "Lave opening visual: a hand applying cream under the eye, with the LAVE script."
+      }
+     ]
+    },
+    {
+     "title": "Brand story",
+     "layout": "narrow",
+     "assets": [
+      {
+       "ref": "bh:06-lave-identity/02",
+       "alt": "Lave brand story slide: \"Brand name LAVE — Who we are\"."
+      }
+     ]
+    },
+    {
+     "title": "Logo",
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "bh:06-lave-identity/03",
+       "alt": "Lave presentation divider: \"LOGO\"."
+      },
+      {
+       "ref": "bh:06-lave-identity/04",
+       "alt": "Logo concept: Lave plus a lavender sprig becomes the wordmark."
+      }
+     ]
+    },
+    {
+     "title": "Campaign concept",
+     "layout": "narrow",
+     "assets": [
+      {
+       "ref": "bh:06-lave-identity/05",
+       "alt": "Lave campaign concept slide."
+      }
+     ]
+    },
+    {
+     "title": "Indoor posters",
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "bh:06-lave-identity/06",
+       "alt": "Lave presentation divider: \"Indoor posters\"."
+      },
+      {
+       "ref": "bh:06-lave-identity/07",
+       "alt": "Indoor posters: cream jar and pump bottle on purple stone with lavender."
+      },
+      {
+       "ref": "bh:06-lave-identity/08",
+       "alt": "Lave presentation divider: \"Mockups\"."
+      },
+      {
+       "ref": "bh:06-lave-identity/09",
+       "alt": "Indoor poster mockup in a sunlit wall frame."
+      },
+      {
+       "ref": "bh:06-lave-identity/10",
+       "alt": "Lave presentation spacer strip."
+      },
+      {
+       "ref": "bh:06-lave-identity/11",
+       "alt": "Lave indoor poster mockup, serum bottle version."
+      },
+      {
+       "ref": "bh:06-lave-identity/12",
+       "alt": "Lave presentation spacer strip."
+      }
+     ]
+    },
+    {
+     "title": "Outdoor posters",
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "bh:06-lave-identity/13",
+       "alt": "Lave presentation divider: \"Outdoor posters\"."
+      },
+      {
+       "ref": "bh:06-lave-identity/14",
+       "alt": "Outdoor posters: products on lavender-covered rocks."
+      },
+      {
+       "ref": "bh:06-lave-identity/15",
+       "alt": "Lave presentation divider: \"Mockups\"."
+      },
+      {
+       "ref": "bh:06-lave-identity/16",
+       "alt": "Outdoor poster mockups in a street-side frame."
+      },
+      {
+       "ref": "bh:06-lave-identity/17",
+       "alt": "Lave presentation spacer strip."
+      }
+     ]
+    },
+    {
+     "title": "Roll-up",
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "bh:06-lave-identity/18",
+       "alt": "Lave presentation divider: \"Roll up\"."
+      }
+     ]
+    },
+    {
+     "layout": "narrow",
+     "assets": [
+      {
+       "ref": "bh:06-lave-identity/19",
+       "alt": "Roll-up banner design."
+      }
+     ]
+    },
+    {
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "bh:06-lave-identity/20",
+       "alt": "Lave presentation divider: \"Mockups\"."
+      },
+      {
+       "ref": "bh:06-lave-identity/21",
+       "alt": "Roll-up banner mockup in a bright lobby."
+      },
+      {
+       "ref": "bh:06-lave-identity/22",
+       "alt": "Lave presentation spacer strip."
+      }
+     ]
+    },
+    {
+     "title": "Die-cut brochure",
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "bh:06-lave-identity/23",
+       "alt": "Lave presentation divider: \"Die cut brochure\"."
+      },
+      {
+       "ref": "bh:06-lave-identity/24",
+       "alt": "Die-cut brochure, front and back, shaped as a face profile."
+      },
+      {
+       "ref": "bh:06-lave-identity/25",
+       "alt": "Lave presentation divider: \"Mockups\"."
+      },
+      {
+       "ref": "bh:06-lave-identity/26",
+       "alt": "Die-cut brochure opened: products, vision and mission."
+      },
+      {
+       "ref": "bh:06-lave-identity/27",
+       "alt": "Lave presentation spacer strip."
+      }
+     ]
+    },
+    {
+     "title": "Social media",
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "bh:06-lave-identity/28",
+       "alt": "Lave presentation divider: \"Social media\"."
+      },
+      {
+       "ref": "bh:06-lave-identity/29",
+       "alt": "Lave presentation spacer strip."
+      }
+     ]
+    },
+    {
+     "layout": "narrow",
+     "assets": [
+      {
+       "ref": "bh:06-lave-identity/30",
+       "alt": "Social post: 30% off, products on stone."
+      }
+     ]
+    },
+    {
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "bh:06-lave-identity/31",
+       "alt": "Lave presentation divider: \"Mockups\"."
+      }
+     ]
+    },
+    {
+     "layout": "narrow",
+     "assets": [
+      {
+       "ref": "bh:06-lave-identity/32",
+       "alt": "Lave 30% off social post on a presentation border."
+      }
+     ]
+    },
+    {
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "bh:06-lave-identity/33",
+       "alt": "Lave presentation spacer strip."
+      }
+     ]
+    },
+    {
+     "title": "Interactive advertising",
+     "note": "A bus-shelter ad that asks passers-by to press and hold to bring a lavender plant back to life.",
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "bh:06-lave-identity/34",
+       "alt": "Lave presentation divider: \"Interactive advertising\"."
+      },
+      {
+       "ref": "bh:06-lave-identity/35",
+       "alt": "Interactive ad states: 0%, 50% and 100% — the lavender blooms."
+      },
+      {
+       "ref": "bh:06-lave-identity/36",
+       "alt": "Lave presentation divider: \"Mockups\"."
+      },
+      {
+       "ref": "bh:06-lave-identity/37",
+       "alt": "Interactive ad mockup at a bus shelter, two states."
+      },
+      {
+       "ref": "bh:06-lave-identity/38",
+       "alt": "Interactive ad mockup with a passer-by."
+      },
+      {
+       "ref": "bh:06-lave-identity/39",
+       "alt": "Lave presentation spacer strip."
+      }
+     ]
+    },
+    {
+     "title": "Packaging & giveaways",
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "bh:06-lave-identity/40",
+       "alt": "Lave presentation divider: \"Packages & giveaways\"."
+      },
+      {
+       "ref": "bh:06-lave-identity/41",
+       "alt": "Packaging and giveaways: tote tag, candle, jar, box, pen and sachet."
+      }
+     ]
+    },
+    {
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "bh:06-lave-identity/42",
+       "alt": "Lave: closing \"Thanks for watching\" slide."
+      }
+     ]
+    },
+    {
+     "title": "Behance cover",
+     "note": "The project thumbnail as it appears on Behance.",
+     "layout": "narrow",
+     "assets": [
+      {
+       "ref": "bh:06-lave-identity/00",
+       "alt": "Lave: Behance project thumbnail."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cruella-title-sequence",
+   "number": "04",
+   "title": "Cruella — Credits",
+   "subtitle": "Title-sequence study in After Effects",
+   "year": "2025",
+   "tier": "A",
+   "featured": true,
+   "disciplines": [
+    "motion"
+   ],
+   "tools": [
+    "After Effects",
+    "Photoshop"
+   ],
+   "tagline": "Names that move like the film.",
+   "intro": "An unofficial study that re-titles scenes from the film Cruella (2021) to the song 'Call Me Cruella'. Each credit is staged inside the shot: rotoscoping lets names sit behind characters, motion tracking pins them to cars and bikes, and colour correction, fractal noise and gradient wipes set the mood of each scene.",
+   "facts": [
+    [
+     "Techniques",
+     "3D text · motion tracking · rotoscoping · colour correction · fractal noise · masking · blur · time-reverse & freeze frame"
+    ],
+    [
+     "Status",
+     "Unofficial study — film footage belongs to its rights holders"
+    ]
+   ],
+   "sources": [
+    "Behance — published 21 Sep 2025 (video + 24 boards)"
+   ],
+   "behance": "https://www.behance.net/gallery/235050327/Credit",
+   "video_on_behance": true,
+   "accent": "#c8102e",
+   "cover": "bh:04-credit-cruella/01",
+   "card": [
+    "bh:04-credit-cruella/01",
+    "bh:04-credit-cruella/07",
+    "bh:04-credit-cruella/22"
+   ],
+   "hero_portrait": "bh:04-credit-cruella/00",
+   "sections": [
+    {
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "bh:04-credit-cruella/01",
+       "alt": "Title card: Credit for film Cruella, in black-and-white graphic layout."
+      }
+     ]
+    },
+    {
+     "title": "Concept & toolkit",
+     "layout": "grid",
+     "cols": 2,
+     "assets": [
+      {
+       "ref": "bh:04-credit-cruella/02",
+       "alt": "Film still from Cruella (2021) used in the presentation — footage belongs to its rights holders."
+      },
+      {
+       "ref": "bh:04-credit-cruella/03",
+       "alt": "Concept idea slide."
+      },
+      {
+       "ref": "bh:04-credit-cruella/04",
+       "alt": "List of visual effects used."
+      },
+      {
+       "ref": "bh:04-credit-cruella/05",
+       "alt": "Slide introducing the song \"Call Me Cruella\", over a film still."
+      }
+     ]
+    },
+    {
+     "title": "Before / after",
+     "note": "All 18 boards: raw shot above, titled frame below, with the technique notes.",
+     "layout": "grid",
+     "cols": 2,
+     "assets": [
+      {
+       "ref": "bh:04-credit-cruella/06",
+       "alt": "Board 01: the title, masked with fractal noise, shifts from grey to red."
+      },
+      {
+       "ref": "bh:04-credit-cruella/07",
+       "alt": "Board 02: rotoscoped car with a tracked credit on the number plate."
+      },
+      {
+       "ref": "bh:04-credit-cruella/08",
+       "alt": "Before/after board 3: raw shot and titled frame from the Cruella title-sequence study."
+      },
+      {
+       "ref": "bh:04-credit-cruella/09",
+       "alt": "Board 04: text emerging from behind a veiled character."
+      },
+      {
+       "ref": "bh:04-credit-cruella/10",
+       "alt": "Before/after board 5: raw shot and titled frame from the Cruella title-sequence study."
+      },
+      {
+       "ref": "bh:04-credit-cruella/11",
+       "alt": "Board 06: spotlit red dress with the credit behind the character."
+      },
+      {
+       "ref": "bh:04-credit-cruella/12",
+       "alt": "Before/after board 7: raw shot and titled frame from the Cruella title-sequence study."
+      },
+      {
+       "ref": "bh:04-credit-cruella/13",
+       "alt": "Before/after board 8: raw shot and titled frame from the Cruella title-sequence study."
+      },
+      {
+       "ref": "bh:04-credit-cruella/14",
+       "alt": "Before/after board 9: raw shot and titled frame from the Cruella title-sequence study."
+      },
+      {
+       "ref": "bh:04-credit-cruella/15",
+       "alt": "Before/after board 10: raw shot and titled frame from the Cruella title-sequence study."
+      },
+      {
+       "ref": "bh:04-credit-cruella/16",
+       "alt": "Before/after board 11: raw shot and titled frame from the Cruella title-sequence study."
+      },
+      {
+       "ref": "bh:04-credit-cruella/17",
+       "alt": "Board 12: credit tucked behind the red gown."
+      },
+      {
+       "ref": "bh:04-credit-cruella/18",
+       "alt": "Before/after board 13: raw shot and titled frame from the Cruella title-sequence study."
+      },
+      {
+       "ref": "bh:04-credit-cruella/19",
+       "alt": "Board 14: zoom-in with 3D text on a lonely scene."
+      },
+      {
+       "ref": "bh:04-credit-cruella/20",
+       "alt": "Before/after board 15: raw shot and titled frame from the Cruella title-sequence study."
+      },
+      {
+       "ref": "bh:04-credit-cruella/21",
+       "alt": "Before/after board 16: raw shot and titled frame from the Cruella title-sequence study."
+      },
+      {
+       "ref": "bh:04-credit-cruella/22",
+       "alt": "Board 17: green-lit figure with red fractal noise."
+      },
+      {
+       "ref": "bh:04-credit-cruella/23",
+       "alt": "Board 17b: motion-tracked credit following a motorbike."
+      }
+     ]
+    },
+    {
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "bh:04-credit-cruella/24",
+       "alt": "Cruella study: closing \"Thanks\" slide."
+      }
+     ]
+    },
+    {
+     "title": "Behance cover",
+     "note": "The project thumbnail as it appears on Behance.",
+     "layout": "narrow",
+     "assets": [
+      {
+       "ref": "bh:04-credit-cruella/00",
+       "alt": "Cruella title-sequence study: Behance project thumbnail."
+      }
+     ]
+    }
+   ],
+   "video_label": "Title sequence — full video",
+   "videos": [
+    {
+     "slug": "",
+     "label": "Title sequence — full video",
+     "poster": 31.5
+    }
+   ]
+  },
+  {
+   "id": "roman-emperors-cover",
+   "number": "05",
+   "title": "Chronicle of the Roman Emperors",
+   "subtitle": "Book cover redesign",
+   "year": "2025",
+   "tier": "B",
+   "featured": false,
+   "disciplines": [
+    "editorial"
+   ],
+   "tools": [
+    "Photoshop"
+   ],
+   "tagline": "Marble, laurel and blackletter.",
+   "intro": "A redesign of the cover for Chris Scarre's history of Rome's emperors: carved busts rise from a laurel wreath in front of the Colosseum, set in deep slate blue with a gold gothic title — front, spine and back.",
+   "facts": [
+    [
+     "Type",
+     "Cover redesign concept"
+    ],
+    [
+     "Deliverables",
+     "Full wrap: front, spine, back · mockups"
+    ]
+   ],
+   "sources": [
+    "Behance — published 21 Sep 2025"
+   ],
+   "behance": "https://www.behance.net/gallery/235044331/Book-cover",
+   "accent": "#e2b878",
+   "cover": "bh:08-book-cover-roman-emperors/02",
+   "card": [
+    "bh:08-book-cover-roman-emperors/02",
+    "bh:08-book-cover-roman-emperors/05"
+   ],
+   "hero_portrait": "bh:08-book-cover-roman-emperors/02",
+   "sections": [
+    {
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "bh:08-book-cover-roman-emperors/05",
+       "alt": "Full cover wrap: back cover copy, spine and front with emperor busts in a laurel wreath."
+      }
+     ]
+    },
+    {
+     "layout": "grid",
+     "cols": 2,
+     "assets": [
+      {
+       "ref": "bh:08-book-cover-roman-emperors/02",
+       "alt": "Mockup: front and back of the book standing on a plinth."
+      },
+      {
+       "ref": "bh:08-book-cover-roman-emperors/03",
+       "alt": "Mockup: the book open face-down, showing back and front."
+      },
+      {
+       "ref": "bh:08-book-cover-roman-emperors/04",
+       "alt": "Mockup: the book lying on a blue surface."
+      },
+      {
+       "ref": "bh:08-book-cover-roman-emperors/01",
+       "alt": "Title lettering: Chronicle of the Roman Emperors."
+      }
+     ]
+    },
+    {
+     "title": "Behance cover",
+     "note": "The project thumbnail as it appears on Behance.",
+     "layout": "narrow",
+     "assets": [
+      {
+       "ref": "bh:08-book-cover-roman-emperors/00",
+       "alt": "Roman Emperors book cover: Behance project thumbnail."
+      }
+     ]
+    }
+   ],
+   "cover_pos": "50% 30%"
+  },
+  {
+   "id": "lyric-video",
+   "number": "06",
+   "title": "Typography — Lyric Video",
+   "subtitle": "Kinetic type in After Effects",
+   "year": "2025",
+   "tier": "B",
+   "featured": false,
+   "disciplines": [
+    "motion"
+   ],
+   "tools": [
+    "After Effects"
+   ],
+   "intro": "A typographic lyric video: words stacked, rotated and coloured warm or cold against a textured night-blue ground. The full piece is a video hosted on Behance.",
+   "facts": [
+    [
+     "Format",
+     "Video"
+    ]
+   ],
+   "sources": [
+    "Behance — published 21 Sep 2025 (video only; one still available)"
+   ],
+   "behance": "https://www.behance.net/gallery/235044987/Typography-(Lyric-video)",
+   "video_on_behance": true,
+   "accent": "#1f6fb2",
+   "cover": "bh:07-typography-lyric-video/00",
+   "card": [
+    "bh:07-typography-lyric-video/00"
+   ],
+   "sections": [
+    {
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "bh:07-typography-lyric-video/00",
+       "alt": "Still from the lyric video: stacked white, red and blue type on a dark textured background."
+      }
+     ]
+    }
+   ],
+   "video_label": "Lyric video"
+  },
+  {
+   "id": "box-store",
+   "number": "07",
+   "title": "Box Store",
+   "subtitle": "Animated explainer — storyboard & motion",
+   "year": "2025",
+   "tier": "C",
+   "featured": false,
+   "disciplines": [
+    "motion"
+   ],
+   "tools": [
+    "Illustrator",
+    "After Effects"
+   ],
+   "intro": "An advertising explainer for an online store, planned as a 13-frame illustrated storyboard — browsing, choosing, paying, delivery — and animated in After Effects. The animation is hosted on Behance.",
+   "facts": [
+    [
+     "Format",
+     "Video · 13-frame storyboard"
+    ]
+   ],
+   "sources": [
+    "Behance — published 21 Sep 2025 (video + storyboard)"
+   ],
+   "behance": "https://www.behance.net/gallery/235052289/Box-store",
+   "video_on_behance": true,
+   "accent": "#a6d33b",
+   "cover": "bh:02-box-store-motion/00",
+   "card": [
+    "bh:02-box-store-motion/00"
+   ],
+   "sections": [
+    {
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "bh:02-box-store-motion/00",
+       "alt": "Box Store wordmark in white on a lime-green pill with bubbles."
+      }
+     ]
+    },
+    {
+     "title": "Storyboard",
+     "layout": "narrow",
+     "assets": [
+      {
+       "ref": "bh:02-box-store-motion/01",
+       "alt": "Thirteen-frame storyboard of the Box Store explainer."
+      }
+     ]
+    }
+   ],
+   "video_label": "Explainer animation",
+   "videos": [
+    {
+     "slug": "",
+     "label": "Explainer animation",
+     "poster": 1.5
+    }
+   ]
+  },
+  {
+   "id": "advertising-posters",
+   "number": "08",
+   "title": "Posters & Billboards",
+   "subtitle": "Awareness and commercial poster studies",
+   "year": "2025",
+   "tier": "C",
+   "featured": false,
+   "disciplines": [
+    "key-art"
+   ],
+   "tools": [
+    "Photoshop",
+    "Illustrator"
+   ],
+   "intro": "Early poster work: awareness campaigns (anti-littering, anti-smoking, youth) and commercial billboards for coffee and shoes, each shown flat and in an outdoor mockup. Brand names appear as speculative student exercises.",
+   "facts": [
+    [
+     "Type",
+     "Speculative / study work"
+    ]
+   ],
+   "sources": [
+    "Behance — published 21 Sep 2025",
+    "Local: coursework deck 4VC014 (PDF, May 2023)"
+   ],
+   "behance": "https://www.behance.net/gallery/235051879/Posters",
+   "accent": "#c0392b",
+   "cover": "bh:03-posters/02",
+   "card": [
+    "bh:03-posters/02"
+   ],
+   "sections": [
+    {
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "bh:03-posters/01",
+       "alt": "Posters project cover: collage of the poster studies."
+      }
+     ]
+    },
+    {
+     "layout": "grid",
+     "cols": 2,
+     "assets": [
+      {
+       "ref": "bh:03-posters/02",
+       "alt": "Change your story: hooded teenager in a dark room."
+      },
+      {
+       "ref": "bh:03-posters/03",
+       "alt": "Find your balance: yoga figure filled with a sunset sea."
+      },
+      {
+       "ref": "bh:03-posters/04",
+       "alt": "Poster study, board 4: flat design and outdoor mockup."
+      },
+      {
+       "ref": "bh:03-posters/05",
+       "alt": "Coffee billboard mockup above a city skyline."
+      },
+      {
+       "ref": "bh:03-posters/06",
+       "alt": "Poster study, board 6: flat design and outdoor mockup."
+      },
+      {
+       "ref": "bh:03-posters/07",
+       "alt": "Shoe billboard mockup on a glass building."
+      },
+      {
+       "ref": "bh:03-posters/08",
+       "alt": "Put it inside the right place: anti-littering billboard."
+      },
+      {
+       "ref": "bh:03-posters/09",
+       "alt": "Poster study, board 9: flat design and outdoor mockup."
+      },
+      {
+       "ref": "bh:03-posters/10",
+       "alt": "STOP: a burning cigarette spelling the word."
+      },
+      {
+       "ref": "bh:03-posters/11",
+       "alt": "Poster study, board 11: flat design and outdoor mockup."
+      }
+     ]
+    },
+    {
+     "title": "Typographic awareness posters",
+     "layout": "grid",
+     "cols": 2,
+     "assets": [
+      {
+       "ref": "x2:coursework-4vc014/p04_awareness-1",
+       "alt": "“Smoking is harmful”: 3D type falling away from a cigarette on a red-to-violet gradient."
+      },
+      {
+       "ref": "x2:coursework-4vc014/p05_awareness-mockup-2",
+       "alt": "“Smoking is harmful” shown on a roadside billboard."
+      },
+      {
+       "ref": "x2:coursework-4vc014/p04_awareness-3",
+       "alt": "“STOP” spelled along a burning cigarette, violet variant."
+      },
+      {
+       "ref": "x2:coursework-4vc014/p05_awareness-mockup-3",
+       "alt": "The violet “STOP” poster on a billboard against a glass facade."
+      }
+     ]
+    },
+    {
+     "title": "Behance cover",
+     "note": "The project thumbnail as it appears on Behance.",
+     "layout": "narrow",
+     "assets": [
+      {
+       "ref": "bh:03-posters/00",
+       "alt": "Posters: Behance project thumbnail."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cv-motion",
+   "number": "09",
+   "title": "Motion CV",
+   "subtitle": "Self-introduction in flat illustration",
+   "year": "2025",
+   "tier": "C",
+   "featured": false,
+   "disciplines": [
+    "motion"
+   ],
+   "tools": [
+    "After Effects",
+    "Illustrator"
+   ],
+   "intro": "A short animated CV: the designer introduces herself, her studies and her tools through flat illustration and bracket-framed titles. The animation is hosted on Behance.",
+   "facts": [
+    [
+     "Format",
+     "Video"
+    ]
+   ],
+   "sources": [
+    "Behance — published 21 Sep 2025 (video + 12 frames)"
+   ],
+   "behance": "https://www.behance.net/gallery/235050263/Cv-motion",
+   "video_on_behance": true,
+   "accent": "#b98f86",
+   "cover": "bh:05-cv-motion/01",
+   "card": [
+    "bh:05-cv-motion/01"
+   ],
+   "sections": [
+    {
+     "layout": "grid",
+     "cols": 2,
+     "assets": [
+      {
+       "ref": "bh:05-cv-motion/01",
+       "alt": "Hello title between two crescent brackets."
+      },
+      {
+       "ref": "bh:05-cv-motion/02",
+       "alt": "Illustrated character waving: I am Shahaden."
+      },
+      {
+       "ref": "bh:05-cv-motion/03",
+       "alt": "CV motion frame: date of birth."
+      },
+      {
+       "ref": "bh:05-cv-motion/04",
+       "alt": "CV motion frame: age."
+      },
+      {
+       "ref": "bh:05-cv-motion/05",
+       "alt": "CV motion frame: location map."
+      },
+      {
+       "ref": "bh:05-cv-motion/06",
+       "alt": "CV motion frame: university."
+      },
+      {
+       "ref": "bh:05-cv-motion/07",
+       "alt": "I'm a graphic designer, with tablet, pencils and camera icons."
+      },
+      {
+       "ref": "bh:05-cv-motion/08",
+       "alt": "Software skills arranged in a ring."
+      },
+      {
+       "ref": "bh:05-cv-motion/09",
+       "alt": "CV motion frame: recap of previous projects."
+      },
+      {
+       "ref": "bh:05-cv-motion/10",
+       "alt": "CV motion frame: hobbies."
+      },
+      {
+       "ref": "bh:05-cv-motion/11",
+       "alt": "CV motion frame: contact details."
+      },
+      {
+       "ref": "bh:05-cv-motion/12",
+       "alt": "CV motion: closing \"Thanks\" frame."
+      }
+     ]
+    },
+    {
+     "title": "Behance cover",
+     "note": "The project thumbnail as it appears on Behance.",
+     "layout": "narrow",
+     "assets": [
+      {
+       "ref": "bh:05-cv-motion/00",
+       "alt": "CV motion: Behance project thumbnail."
+      }
+     ]
+    }
+   ],
+   "video_label": "Animated CV",
+   "videos": [
+    {
+     "slug": "",
+     "label": "Animated CV",
+     "poster": 10
+    }
+   ]
+  },
+  {
+   "id": "crystal-key",
+   "number": "10",
+   "title": "Crystal Key",
+   "subtitle": "Mobile game — brief, personas, UI kit & screens",
+   "year": "2026",
+   "tier": "B",
+   "featured": false,
+   "disciplines": [
+    "ui",
+    "motion"
+   ],
+   "tools": [
+    "Figma"
+   ],
+   "intro": "A mission-based mobile story game: the player searches for a magical key to free Layl — the boy from The Night Knight — from a cursed gemstone before the timer runs out. The case covers the game brief, user goals, two player personas, the logo at app-icon sizes, a UI kit, colour palette, a 360° forest environment, the game screens, tutorial, win/lose screens and hand-drawn wireframes.",
+   "facts": [
+    [
+     "Type",
+     "Game & UI design case study"
+    ],
+    [
+     "Audience",
+     "Casual mobile players, 10+"
+    ]
+   ],
+   "sources": [
+    "Local: per.pdf — single-page Figma export (1920 × 19 435 px). Year inferred: the game reuses Layl from The Night Knight (June 2026)."
+   ],
+   "accent": "#1f8dda",
+   "cover": "x2:crystal-key/s10_panorama",
+   "card": [
+    "x2:crystal-key/s00_cover"
+   ],
+   "sections": [
+    {
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "x2:crystal-key/s00_cover",
+       "alt": "Crystal Key title screen: bubbly blue-and-orange logo over a painted forest path."
+      }
+     ]
+    },
+    {
+     "title": "Brief & audience",
+     "layout": "grid",
+     "cols": 2,
+     "assets": [
+      {
+       "ref": "x2:crystal-key/s01",
+       "alt": "Game brief: name, category, story premise and competitor inspiration, beside a phone mockup."
+      },
+      {
+       "ref": "x2:crystal-key/s02",
+       "alt": "User goals and target audience: missions against a timer, find the key, break the crystal, rescue the hero."
+      }
+     ]
+    },
+    {
+     "title": "Hero & players",
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "x2:crystal-key/s03",
+       "alt": "Main character sheet: Layl, the trapped boy — description, personality, and 3D turnaround."
+      }
+     ]
+    },
+    {
+     "layout": "grid",
+     "cols": 2,
+     "assets": [
+      {
+       "ref": "x2:crystal-key/s04",
+       "alt": "Persona: Layla, 16, high-school student from Giza — goals, pain points and why she would play."
+      },
+      {
+       "ref": "x2:crystal-key/s05",
+       "alt": "Persona: Ahmed, 23, university student from Alexandria — goals, pain points and why he would play."
+      }
+     ]
+    },
+    {
+     "title": "Design system",
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "x2:crystal-key/s07",
+       "alt": "UI kit: Crystal Key type scale, panels, ribbons, buttons and icon set."
+      }
+     ]
+    },
+    {
+     "layout": "grid",
+     "cols": 2,
+     "assets": [
+      {
+       "ref": "x2:crystal-key/s06",
+       "alt": "Game logo with crystal key icon, tested at 400, 320, 256 and 192 px."
+      },
+      {
+       "ref": "x2:crystal-key/s08",
+       "alt": "Colour palette: ten swatches from deep blue and cyan to gold, red, brown and green."
+      }
+     ]
+    },
+    {
+     "title": "World",
+     "layout": "grid",
+     "cols": 2,
+     "assets": [
+      {
+       "ref": "x2:crystal-key/s09",
+       "alt": "Forest environment art: the glowing crystal shrine and the forest path."
+      },
+      {
+       "ref": "x2:crystal-key/s10",
+       "alt": "360° forest environment panorama."
+      }
+     ]
+    },
+    {
+     "title": "Screens",
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "x2:crystal-key/s11",
+       "alt": "Game screens: splash, story intro, loading, level map, settings and pause panels."
+      }
+     ]
+    },
+    {
+     "layout": "grid",
+     "cols": 2,
+     "assets": [
+      {
+       "ref": "x2:crystal-key/s12",
+       "alt": "Tutorial screens showing how to play."
+      },
+      {
+       "ref": "x2:crystal-key/s13",
+       "alt": "Win and loss screens, mini-game and rewards screens."
+      }
+     ]
+    },
+    {
+     "title": "Wireframes",
+     "layout": "grid",
+     "cols": 3,
+     "assets": [
+      {
+       "ref": "x2:crystal-key/s14",
+       "alt": "Hand-drawn wireframes, screens 1–5."
+      },
+      {
+       "ref": "x2:crystal-key/s15",
+       "alt": "Hand-drawn wireframes, screens 6–10."
+      },
+      {
+       "ref": "x2:crystal-key/s16",
+       "alt": "Hand-drawn wireframes, screens 11–15."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ama-sushi",
+   "number": "11",
+   "title": "AMA Sushi",
+   "subtitle": "Menu brochure, die-cut brochure & flyer",
+   "year": "2023",
+   "tier": "C",
+   "featured": false,
+   "disciplines": [
+    "editorial"
+   ],
+   "tools": [],
+   "intro": "Print coursework for a sushi restaurant in Heliopolis: a tri-fold menu brochure with cherry-blossom art, a lantern-shaped die-cut brochure, and a round die-cut flyer — each carrying the full menu, contact details and an online-order promo code.",
+   "facts": [
+    [
+     "Type",
+     "University coursework (module 4VC014)"
+    ],
+    [
+     "Formats",
+     "Tri-fold brochure · die-cut tri-fold · die-cut flyer"
+    ]
+   ],
+   "sources": [
+    "Local: coursework deck 4VC014 (PDF, 14 pages, May 2023)"
+   ],
+   "accent": "#c97b73",
+   "cover": "x2:coursework-4vc014/p08_trifold-mockup",
+   "card": [
+    "x2:coursework-4vc014/p08_trifold-mockup"
+   ],
+   "sections": [
+    {
+     "layout": "full",
+     "assets": [
+      {
+       "ref": "x2:coursework-4vc014/p08_trifold-mockup",
+       "alt": "AMA Sushi tri-fold brochure mockup on a desk, inside and outside spreads."
+      }
+     ]
+    },
+    {
+     "title": "Tri-fold menu brochure",
+     "layout": "grid",
+     "cols": 2,
+     "assets": [
+      {
+       "ref": "x2:coursework-4vc014/p07_trifold-inside",
+       "alt": "Brochure outer panels: about text, “Enjoy” lettering, contact details and the AMA Sushi logo."
+      },
+      {
+       "ref": "x2:coursework-4vc014/p07_trifold-outside",
+       "alt": "Brochure menu panels: salads, appetizers, combos, soups, temaki and oshi sushi with prices."
+      }
+     ]
+    },
+    {
+     "title": "Die-cut brochure",
+     "layout": "grid",
+     "cols": 2,
+     "assets": [
+      {
+       "ref": "x2:coursework-4vc014/p09_diecut-brochure-1",
+       "alt": "Lantern-shaped die-cut brochure, outer side."
+      },
+      {
+       "ref": "x2:coursework-4vc014/p09_diecut-brochure-2",
+       "alt": "Lantern-shaped die-cut brochure, menu side."
+      }
+     ]
+    },
+    {
+     "title": "Die-cut flyer",
+     "layout": "row",
+     "assets": [
+      {
+       "ref": "x2:coursework-4vc014/p10_flyer-front",
+       "alt": "Round die-cut flyer, front: logo, address and promo code."
+      },
+      {
+       "ref": "x2:coursework-4vc014/p10_flyer-back",
+       "alt": "Round die-cut flyer, back: menu prices framed by green leaves."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "al-hadath-report",
+   "number": "12",
+   "title": "Al Hadath — News Report",
+   "subtitle": "Broadcast news package — edit & motion graphics",
+   "year": "",
+   "tier": "C",
+   "featured": false,
+   "disciplines": [
+    "motion"
+   ],
+   "tools": [],
+   "intro": "A short news report for the Al Hadath channel. The animated channel ident opens and closes the piece; between them run field footage from Baghdad (officials meeting army officers, a crowd with Iraqi flags at the Freedom Monument in Tahrir Square) and a street interview.",
+   "facts": [
+    [
+     "Type",
+     "Broadcast news report"
+    ],
+    [
+     "Role",
+     "Editing & motion graphics"
+    ],
+    [
+     "Length",
+     "34 s"
+    ]
+   ],
+   "sources": [
+    "Local: WhatsApp video (received 2026-12-09); the file carries no date. Authorship confirmed by the user on 2026-12-09."
+   ],
+   "accent": "#1b2fc4",
+   "cover": "still:al-hadath-11.5",
+   "card": [
+    "still:al-hadath-11.5"
+   ],
+   "videos": [
+    {
+     "slug": "",
+     "label": "News report — full video",
+     "poster": 11.5
+    }
+   ],
+   "sections": [
+    {
+     "title": "Frames",
+     "layout": "grid",
+     "cols": 3,
+     "assets": [
+      {
+       "ref": "still:al-hadath-1.2",
+       "alt": "Al Hadath channel ident: white Arabic and English logotype with red corner brackets on deep blue."
+      },
+      {
+       "ref": "still:al-hadath-14",
+       "alt": "Demonstrators raising Iraqi flags and victory signs, channel bug in the corner."
+      },
+      {
+       "ref": "still:al-hadath-17",
+       "alt": "Street interview: a woman speaks into Al Hadath and Al Arabiya microphones in front of the crowd."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
