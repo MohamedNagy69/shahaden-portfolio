@@ -58,9 +58,227 @@
     addEventListener("keydown", (e) => { if (e.key === "Escape" && btn.getAttribute("aria-expanded") === "true") { set(false); btn.focus(); } });
   }
 
+  /* ---------- "design build": the page assembles itself like a live design file
+     (cursor swarm → sparkle anchors → wireframe placeholders / text bars → real content) */
+  const bfx = (() => {
+    if (reduce) return null;
+    const layer = document.createElement("div");
+    layer.className = "bfx"; layer.setAttribute("aria-hidden", "true");
+    document.body.appendChild(layer);
+    const EASE = "cubic-bezier(.65,0,.35,1)";
+    const ARROW = '<svg viewBox="0 0 11 15"><path d="M.8.8v11.6l3-2.9 2 4.6 2-.9-2-4.5h4.2z" fill="#fff" stroke="#07091a" stroke-width=".9" stroke-linejoin="round"/></svg>';
+    const SPARK = '<svg viewBox="0 0 12 12"><path d="M6 0C6.4 4 8 5.6 12 6 8 6.4 6.4 8 6 12 5.6 8 4 6.4 0 6 4 5.6 5.6 4 6 0z" fill="#fff"/></svg>';
+    const ICO = '<svg viewBox="0 0 14 12" fill="none" stroke="#fff" stroke-width="1"><rect x=".5" y=".5" width="13" height="11" rx="1"/><path d="M1 10l4-4 3 3 2-2 3 3"/><circle cx="10" cy="3.6" r="1.1"/></svg>';
+    let mark = "";
+    const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+    const add = (cls, html = "") => { const n = document.createElement("div"); n.className = cls + mark; n.innerHTML = html; layer.appendChild(n); return n; };
+    const at = (n, x, y) => { n.style.transform = `translate(${x}px,${y}px)`; };
+    const fadeOut = (n, ms = 400, delay = 0) => n.animate([{ opacity: 1 }, { opacity: 0 }], { duration: ms, delay, fill: "forwards" }).finished.then(() => n.remove(), () => n.remove());
+    // where an element will settle once its reveal transform is gone
+    const settle = (el) => {
+      let x = 0, y = 0;
+      for (let n = el; n && n !== document.body; n = n.parentElement) {
+        if (!n.matches("[data-reveal], [data-fade]")) continue;
+        const tf = getComputedStyle(n).transform;
+        if (tf && tf !== "none") { const m = new DOMMatrixReadOnly(tf); x += m.m41; y += m.m42; }
+      }
+      return { m41: x, m42: y };
+    };
+    const box = (el) => { const r = el.getBoundingClientRect(), m = settle(el); return { x: r.left + scrollX - m.m41, y: r.top + scrollY - m.m42, w: r.width, h: r.height }; };
+
+    const cursor = (x, y) => { const c = add("bfx__cur", ARROW); c.x = x; c.y = y; at(c, x, y); return c; };
+    const glide = (c, x, y, ms, easing = EASE) => {
+      const a = c.animate([{ transform: `translate(${c.x}px,${c.y}px)` }, { transform: `translate(${x}px,${y}px)` }], { duration: ms, easing, fill: "forwards" });
+      c.x = x; c.y = y;
+      return a.finished.then(() => { if (c.isConnected) { at(c, x, y); a.cancel(); } }, () => {});
+    };
+    const spark = (x, y, delay = 0, life = 900) => {
+      const s = add("bfx__spark", SPARK); s.style.opacity = 0;
+      const t = (sc, rot) => `translate(${x}px,${y}px) scale(${sc}) rotate(${rot}deg)`;
+      s.animate([{ opacity: 0, transform: t(0, 0) }, { opacity: 1, transform: t(1.15, 45), offset: .35 }, { opacity: .8, transform: t(.8, 90), offset: .7 }, { opacity: 0, transform: t(0, 135) }],
+        { duration: life, delay, easing: "ease-out", fill: "forwards" }).finished.then(() => s.remove(), () => s.remove());
+    };
+    // white wireframe placeholder growing from its top-left corner, node dots, image glyph, blue size pill
+    const frame = async (r, { pill = false, icon = false, grow = 420 } = {}) => {
+      const f = add("bfx__frame" + (pill ? " bfx__frame--pill" : ""), pill ? "" :
+        '<i class="bfx__n"></i><i class="bfx__n"></i><i class="bfx__n"></i><i class="bfx__n"></i>' +
+        (icon ? `<span class="bfx__ico">${ICO}</span>` : "") + `<span class="bfx__pill">${Math.round(r.w)} × ${Math.round(r.h)}</span>`);
+      at(f, r.x, r.y);
+      const g = f.animate([{ width: "0px", height: "0px" }, { width: r.w + "px", height: r.h + "px" }], { duration: grow, easing: EASE, fill: "forwards" });
+      spark(r.x, r.y); spark(r.x + r.w, r.y + r.h, grow * .7);
+      await g.finished.catch(() => {});
+      const p = f.querySelector(".bfx__pill"); if (p) p.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 180, fill: "forwards" });
+      return f;
+    };
+    // one placeholder bar per rendered line of text
+    const lines = (el) => {
+      const rg = document.createRange(); rg.selectNodeContents(el);
+      const m = settle(el), out = [];
+      [...rg.getClientRects()].forEach((q) => {
+        if (q.width < 6 || q.height < 4) return;
+        const x = q.left + scrollX - m.m41, y = q.top + scrollY - m.m42;
+        const L = out.find((o) => Math.abs(o.y - y) < q.height * .5);
+        if (L) { const right = Math.max(L.x + L.w, x + q.width); L.x = Math.min(L.x, x); L.w = right - L.x; L.h = Math.max(L.h, q.height); }
+        else out.push({ x, y, w: q.width, h: q.height });
+      });
+      return out.slice(0, 14);
+    };
+    const bars = async (el, { step = 55, grow = 360 } = {}) => {
+      const ls = lines(el);
+      const ns = ls.map((l, k) => {
+        const b = add("bfx__bar"), y = l.y + l.h * .18;
+        b.style.width = l.w + "px"; b.style.height = l.h * .64 + "px"; at(b, l.x, y);
+        b.animate([{ transform: `translate(${l.x}px,${y}px) scaleX(0)` }, { transform: `translate(${l.x}px,${y}px) scaleX(1)` }], { duration: grow, delay: k * step, easing: EASE, fill: "backwards" });
+        return b;
+      });
+      if (ls[0]) spark(ls[0].x, ls[0].y);
+      await wait(grow + Math.max(0, ls.length - 1) * step);
+      return ns;
+    };
+    // blue "picked layer" box
+    const select = (r, ms = 520) => {
+      const s = add("bfx__sel", "<i></i><i></i><i></i><i></i>");
+      at(s, r.x - 4, r.y - 4); s.style.width = r.w + 8 + "px"; s.style.height = r.h + 8 + "px";
+      s.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 120 }); fadeOut(s, 250, ms);
+    };
+    // small cursors drifting around an area, a few hops each, then gone
+    let alive = 0;
+    const drifters = (a, n, life = 2200) => {
+      for (let k = 0; k < n && alive < 10; k++) {
+        alive++;
+        const c = cursor(a.x + Math.random() * a.w, a.y + Math.random() * a.h); c.style.opacity = 0;
+        (async () => {
+          await wait(k * 90);
+          c.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 250, fill: "forwards" });
+          const hops = 1 + ((Math.random() * 2) | 0);
+          for (let h = 0; h < hops; h++) { await glide(c, c.x + (Math.random() - .5) * 170, c.y + (Math.random() - .5) * 90, (life / hops) * .75); await wait((life / hops) * .25); }
+          await fadeOut(c, 300); alive--;
+        })();
+      }
+    };
+    // a tight flock of cursors circling the centre, then collapsing to a point
+    const swarm = async (cx, cy, n = 12) => {
+      const cs = Array.from({ length: n }, () => cursor(cx + (Math.random() - .5) * 90, cy + (Math.random() - .5) * 50));
+      cs.forEach((c) => c.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 200 }));
+      for (let k = 0; k < 3; k++) await Promise.all(cs.map(() => 0).map((_, j) => { const a = Math.random() * Math.PI * 2, rr = 18 + Math.random() * 42; return glide(cs[j], cx + Math.cos(a) * rr * 1.6, cy + Math.sin(a) * rr * .8, 250, "ease-in-out"); }));
+      cs.forEach((c) => fadeOut(c, 260));
+      await Promise.all(cs.map((c) => glide(c, cx, cy, 260, "cubic-bezier(.5,0,.75,0)")));
+    };
+    // build one unit: media -> wireframe, buttons/links -> blue pick, text -> line bars; then it appears
+    const show = (el) => { if (el.classList.contains("bfx-in")) return; el.classList.add("bfx-in"); el.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 500, easing: "ease-out" }); };
+    const build = async (el) => {
+      const kind = el.matches("img,video") ? "media" : el.matches("button,a") ? "ctl" : "text";
+      const tgt = kind === "media" ? (el.closest('[data-reveal="clip"]') || (el.parentElement.tagName === "PICTURE" ? el.parentElement : el)) : el;
+      const r = box(tgt);
+      if (r.w < 8 || r.h < 6) { show(el); return; }
+      if (kind === "media" || Math.random() < .45) drifters({ x: r.x - 40, y: r.y - 30, w: r.w + 80, h: Math.min(r.h, innerHeight * .6) + 60 }, kind === "media" ? 2 : 1, 1700);
+      if (kind === "media") {
+        if (r.w < 40 || r.h < 40) { show(el); return; }
+        const f = await frame(r, { icon: true, grow: 400 }); show(el); await wait(350); fadeOut(f, 420);
+      } else if (kind === "ctl") {
+        select(r, 560); spark(r.x + r.w, r.y); await wait(150); show(el);
+      } else {
+        const ns = await bars(el, { step: 45, grow: 320 }); show(el); await wait(200); ns.forEach((b, k) => fadeOut(b, 360, k * 25));
+      }
+    };
+    return { layer, box, frame, bars, spark, select, drifters, swarm, fadeOut, wait, build, setMark: (m) => { mark = m ? " " + m : ""; } };
+  })();
+
+  /* header: a dark pill placeholder, then each item is picked and dropped in (every page) */
+  const goEl = (el) => el && el.classList.add("bfx-go");
+  const siteHead = $(".site-head");
+  const headBits = siteHead ? $$(".brand, .site-nav a, .site-status, .menu-btn", siteHead).filter((e) => e.getClientRects().length) : [];
+  const buildHead = async (stop = () => false) => {
+    if (!bfx || !headBits.length) { headBits.forEach(goEl); return; }
+    const B = bfx, rs = headBits.map((e) => B.box(e)), x0 = Math.min(...rs.map((r) => r.x)) - 14, y0 = Math.min(...rs.map((r) => r.y)) - 8;
+    const r = { x: x0, y: y0, w: Math.max(...rs.map((r) => r.x + r.w)) + 14 - x0, h: Math.max(...rs.map((r) => r.y + r.h)) + 8 - y0 };
+    const pill = await B.frame(r, { pill: true, grow: 380 });
+    for (let k = 0; k < headBits.length && !stop(); k++) { B.select(rs[k]); goEl(headBits[k]); await B.wait(95); }
+    headBits.forEach(goEl);
+    await B.wait(350); B.fadeOut(pill, 400);
+  };
+
+  /* home intro: built the same way, element by element, with the header bar assembling at the top */
+  const heroEl = $(".hero");
+  if (heroEl && bfx && doc.classList.contains("bfx-hold")) {
+    const B = bfx, q = (s) => $(s, heroEl);
+    const name = q(".hero__name"), go = (el) => el && el.classList.add("bfx-go");
+    const parts = [[q(".hero__kicker"), "text"], [name, "name"], [q(".hero__archwrap"), "img"], [q(".hero__statement"), "text"], [q(".hero__disc"), "text"], [q(".hero__scroll"), "text"]].filter(([el]) => el);
+    const evs = ["pointerdown", "keydown", "wheel", "touchstart"];
+    let done = false;
+    const finish = () => {
+      if (done) return; done = true;
+      [...parts.map(([el]) => el), ...headBits, ...$$("[data-fade]", heroEl)].forEach(go);
+      name && name.classList.remove("bfx-wire");
+      $$(".is-intro", B.layer).forEach((n) => B.fadeOut(n, 250));
+      B.setMark("");
+      evs.forEach((t) => removeEventListener(t, finish));
+    };
+    evs.forEach((t) => addEventListener(t, finish, { passive: true }));
+    name && name.classList.add("bfx-wire");
+    B.setMark("is-intro");
+    (async () => {
+      const vw = innerWidth, vh = innerHeight, sx = scrollX, sy = scrollY;
+      await B.swarm(sx + vw * .5, sy + vh * .42, 12);
+      if (done) return;
+      for (let k = 0; k < 14; k++) B.spark(sx + vw * (.06 + Math.random() * .88), sy + vh * (.1 + Math.random() * .8), k * 28, 700);
+      B.drifters({ x: sx + vw * .05, y: sy + vh * .15, w: vw * .9, h: vh * .75 }, 7, 2600);
+      await B.wait(160);
+      const jobs = [];
+      jobs.push(buildHead(() => done));
+      parts.forEach(([el, kind], j) => jobs.push(B.wait(120 + j * 110).then(async () => {
+        if (done) return;
+        if (kind === "text") { const ns = await B.bars(el, { step: 45, grow: 320 }); go(el); await B.wait(200); ns.forEach((b, k) => B.fadeOut(b, 350, k * 25)); return; }
+        const f = await B.frame(B.box(el), { icon: kind === "img", grow: 460 });
+        go(el);
+        if (kind === "name") B.wait(950).then(() => name.classList.remove("bfx-wire"));
+        await B.wait(kind === "name" ? 750 : 450); B.fadeOut(f, 450);
+      })));
+      await Promise.all(jobs);
+      await B.wait(500);
+      finish();
+    })();
+  } else {
+    if (heroEl) $$(".hero > *", heroEl).forEach(goEl);
+    if (bfx && doc.classList.contains("bfx-hold")) buildHead(); else headBits.forEach(goEl);
+  }
+
+  /* every other block on the page (main + footer) is a build unit: hidden until it scrolls in, then built */
+  if (bfx) {
+    const SKIP = ".hero, .ticker, .menu, [data-lightbox], .bfx, .site-head, .skip, .cursor";
+    const ANY = "h1,h2,h3,h4,h5,p,li,dt,dd,figcaption,blockquote,button,a.btn,a.feature__link,a.contact__mail,img,video";
+    const cands = $$("main, footer").flatMap((s) => $$(ANY, s)).filter((e) => !e.closest(SKIP));
+    const pool = new Set(cands);
+    // media always; text only at the innermost level so nothing is built twice
+    const units = cands.filter((e) => e.matches("img,video") || !$$(ANY, e).some((d) => pool.has(d)));
+    doc.classList.add("bfx-on");
+    // units inside a clipped reveal are watched through their container (the clip hides them from the observer)
+    const watch = new Map();
+    units.forEach((u) => {
+      u.classList.add("bfx-u");
+      const t = u.closest('[data-reveal="clip"]') || u;
+      watch.has(t) ? watch.get(t).push(u) : watch.set(t, [u]);
+    });
+    let k = 0;
+    const uio = new IntersectionObserver((es) => {
+      k = 0;
+      es.filter((e) => e.isIntersecting).forEach((e) => {
+        uio.unobserve(e.target);
+        watch.get(e.target).forEach((u) => setTimeout(() => bfx.build(u), k++ * 70));
+      });
+    }, { rootMargin: "0px", threshold: 0 });
+    watch.forEach((_, t) => uio.observe(t));
+  }
+
   /* ---------- scroll reveals */
+  const reveal = (el) => el.classList.add("is-in");
   const io = new IntersectionObserver((entries) => {
-    entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); } });
+    entries.forEach((e) => {
+      if (!e.isIntersecting) return;
+      io.unobserve(e.target);
+      const el = e.target, d = 0;
+      setTimeout(() => reveal(el), d);
+    });
   }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
   $$("[data-reveal]").forEach((el) => {
     // stagger siblings inside the same parent

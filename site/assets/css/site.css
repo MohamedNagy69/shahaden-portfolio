@@ -453,3 +453,45 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .cs-film__more { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s5); margin-top: var(--s7); }
 .cs-film__more--one { grid-template-columns: minmax(0, 1fr); max-width: 1100px; }
 @media (max-width: 760px) { .cs-film__more { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- "design build": the page assembles itself like a live design file —
+   a cursor swarm, sparkle anchors, white wireframe placeholders with node handles and size pills, then real content */
+:root { --wire: rgba(243, 238, 228, .42); --wire-fill: rgba(243, 238, 228, .045); --sel: #3d8bff; }
+.bfx { position: absolute; left: 0; top: 0; width: 100%; height: 0; z-index: 45; pointer-events: none; }
+.bfx > * { position: absolute; left: 0; top: 0; }
+/* wireframe placeholder */
+.bfx__frame { width: 0; height: 0; border: 1px solid var(--wire); background: var(--wire-fill); box-sizing: border-box; }
+.bfx__frame--pill { border-radius: 999px; background: rgba(0, 0, 0, .55); border-color: rgba(243, 238, 228, .16); }
+.bfx__n { position: absolute; width: 5px; height: 5px; border-radius: 50%; background: #fff; transform: translate(-50%, -50%); box-shadow: 0 0 6px rgba(255, 255, 255, .6); }
+.bfx__n:nth-of-type(1) { left: 0; top: 0; } .bfx__n:nth-of-type(2) { left: 100%; top: 0; }
+.bfx__n:nth-of-type(3) { left: 0; top: 100%; } .bfx__n:nth-of-type(4) { left: 100%; top: 100%; }
+.bfx__ico { position: absolute; left: 50%; top: 50%; width: 14px; height: 12px; margin: -6px 0 0 -7px; opacity: .45; }
+.bfx__pill { position: absolute; left: 50%; top: 100%; transform: translate(-50%, -50%); font: 600 9px/1 var(--f-mono); letter-spacing: .03em; color: #fff; background: var(--sel); padding: 3px 5px; border-radius: 3px; white-space: nowrap; opacity: 0; }
+/* text placeholder bars, one per line */
+.bfx__bar { height: 0; border: 1px solid var(--wire); background: var(--wire-fill); box-sizing: border-box; transform-origin: 0 50%; }
+/* selection box (blue, like a picked layer) */
+.bfx__sel { border: 1px solid var(--sel); box-sizing: border-box; background: rgba(61, 139, 255, .12); }
+.bfx__sel i { position: absolute; width: 5px; height: 5px; background: #fff; border: 1px solid var(--sel); transform: translate(-50%, -50%); }
+.bfx__sel i:nth-child(1) { left: 0; top: 0; } .bfx__sel i:nth-child(2) { left: 100%; top: 0; }
+.bfx__sel i:nth-child(3) { left: 0; top: 100%; } .bfx__sel i:nth-child(4) { left: 100%; top: 100%; }
+/* sparkle anchor */
+.bfx__spark { width: 11px; height: 11px; margin: -5.5px 0 0 -5.5px; }
+.bfx__spark svg { display: block; width: 100%; height: 100%; }
+/* small arrow cursor */
+.bfx__cur { width: 0; height: 0; }
+.bfx__cur svg { display: block; width: 11px; height: 15px; filter: drop-shadow(0 1px 2px rgba(0, 0, 0, .6)); }
+/* home hero: held until main.js builds it (.bfx-go per element); .bfx-free is the 5 s fail-safe */
+.bfx-hold:not(.bfx-free) .hero :is(.ch, .hero__role, .hero__arch, [data-fade]) { animation-play-state: paused; }
+.bfx-hold:not(.bfx-free) .site-head :is(.brand, .site-nav a, .site-status, .menu-btn):not(.bfx-go) { opacity: 0; }
+.bfx-hold .site-head :is(.brand, .site-nav a, .site-status, .menu-btn) { transition: opacity .35s; }
+.bfx-hold:not(.bfx-free) .hero__archwrap:not(.bfx-go) { opacity: 0; }
+.bfx-hold .hero__archwrap { transition: opacity .4s; }
+.bfx-hold .hero .bfx-go:is([data-fade]), .bfx-hold .hero .bfx-go :is(.ch, .hero__role, .hero__arch) { animation-play-state: running; }
+.bfx-hold .hero .bfx-go[data-fade], .bfx-hold .hero .bfx-go .hero__arch { animation-delay: 0s; }
+.bfx-hold .hero .bfx-go .hero__role { animation-delay: .35s; }
+.bfx-hold .hero .bfx-go .ch, .bfx-hold .hero .bfx-go .hero__line--2 .ch { animation-delay: calc(var(--i) * 32ms); }
+/* the name is drawn as outlines first, then filled */
+.bfx-hold .hero__name { -webkit-text-stroke: 1px transparent; transition: color .8s var(--ease-out), -webkit-text-stroke-color .8s; }
+.bfx-hold .hero__name.bfx-wire { color: transparent; -webkit-text-stroke-color: var(--bone); }
+.bfx-on .bfx-u:not(.bfx-in) { opacity: 0; }
+@media (prefers-reduced-motion: reduce) { .bfx { display: none; } }

@@ -174,6 +174,7 @@ def head(title, desc, prefix="", og=None, jsonld=None):
 <link rel="icon" href="{prefix}assets/favicon.svg" type="image/svg+xml">
 {FONTS}
 <link rel="stylesheet" href="{prefix}assets/css/site.css">
+<script>/* hold the home hero until the "design build" intro starts; fail-safe releases it */(function(d){{if(!matchMedia("(prefers-reduced-motion: reduce)").matches)d.classList.add("bfx-hold");setTimeout(function(){{d.classList.add("bfx-free")}},5000)}})(document.documentElement)</script>
 {ld}
 </head>"""
 
