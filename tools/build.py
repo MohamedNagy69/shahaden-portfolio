@@ -14,6 +14,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 PORT = os.path.dirname(HERE)
 ROOT = os.path.dirname(PORT)                      # SN/
 SITE = os.path.join(PORT, "site")
+
+
+def asset_v(rel):
+    import hashlib
+    with open(os.path.join(SITE, rel), "rb") as f:
+        return hashlib.md5(f.read()).hexdigest()[:10]
 MEDIA = os.path.join(SITE, "media")
 VIDEO_SRC = os.path.join(ROOT, "_video-source")   # drop <project-id>.mp4/.mov/... here; originals are never modified
 VIDEO_EXT = (".mp4", ".mov", ".m4v", ".mkv", ".webm", ".avi")
@@ -173,7 +179,7 @@ def head(title, desc, prefix="", og=None, jsonld=None):
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{prefix}assets/favicon.svg" type="image/svg+xml">
 {FONTS}
-<link rel="stylesheet" href="{prefix}assets/css/site.css">
+<link rel="stylesheet" href="{prefix}assets/css/site.css?v={asset_v('assets/css/site.css')}">
 <script>/* hold the home hero until the "design build" intro starts; fail-safe releases it */(function(d){{if(!matchMedia("(prefers-reduced-motion: reduce)").matches)d.classList.add("bfx-hold");setTimeout(function(){{d.classList.add("bfx-free")}},5000)}})(document.documentElement)</script>
 {ld}
 </head>"""
@@ -214,7 +220,7 @@ def footer(prefix=""):
   <figure><img alt="" data-lb-img><figcaption class="mono" data-lb-cap></figcaption></figure>
   <button class="lightbox__nav lightbox__next" data-lb-next aria-label="Next image">→</button>
 </dialog>
-<script src="{prefix}assets/js/main.js" defer></script>
+<script src="{prefix}assets/js/main.js?v={asset_v('assets/js/main.js')}" defer></script>
 </body>
 </html>"""
 

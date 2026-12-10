@@ -7,3 +7,11 @@ DirectoryIndex index.html
 RewriteEngine On
 RewriteCond %{REQUEST_URI} !^/site/
 RewriteRule ^(.*)$ /site/$1 [L]
+
+# Pages: always revalidate, so a new deploy shows at once.
+# CSS/JS links carry ?v=<content hash> (build.py), so they can stay cached long-term safely.
+<IfModule mod_headers.c>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
