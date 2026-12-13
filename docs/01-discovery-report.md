@@ -85,7 +85,7 @@ Updated positioning: *graphic designer and 3D storyteller who builds worlds and 
 4. **Cruella title-sequence study**: motion craft, clearly labelled as an unofficial study.
 
 ## Things to check (not fixed by me)
-- **Email mismatch.** Behance shows `shahadensli@gmail.com`, and the CV slide shows `shahadenali3@gmail.com`. The site uses the Behance address. Confirm which one is current; it can be changed in `data/projects.json` under `designer.contact`.
+- **Email mismatch.** Behance shows `shahadensli@gmail.com`, and the CV slide shows `shahadenali3@gmail.com`. Resolved on 2026-12-13: the owner confirmed `shahadenali3@gmail.com`, and the site now uses it (`data/projects.json`, contact email).
 - The Night Knight posters in the folder are compressed re-exports. Higher-resolution masters would noticeably improve the hero.
 - Behance titles such as "Credit" and "Book cover" are vague. Descriptive titles would help search.
 
