@@ -385,7 +385,7 @@ def contact(prefix=""):
     <li><a href="{esc(c['instagram'])}" target="_blank" rel="noopener">Instagram ↗</a></li>
     <li><a href="tel:{tel}">{esc(c['phone'])}</a></li>
     <li><a href="https://wa.me/{tel.lstrip('+')}" target="_blank" rel="noopener">WhatsApp ↗</a></li>
-    <li><a href="assets/cv/Shahaden-Ali-CV.pdf" download="Shahaden-Ali-CV.pdf" type="application/pdf">CV ↓</a></li>
+    <li><a href="assets/cv/Shahaden-Ali-CV.pdf" download="Shahaden-Ali-CV.pdf" type="application/pdf">Download CV ↓</a></li>
   </ul>
   <p class="contact__note serif">Open to freelance and full-time work — identities, key art, motion and 3D.</p>
 </section>"""
