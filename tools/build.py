@@ -212,6 +212,7 @@ def footer(prefix=""):
     return f"""<footer class="site-foot">
   <p class="mono">© 2026 {esc(D['name'])}</p>
   <p class="mono">Archive: {len(PROJECTS)} projects · {n_img} images</p>
+  <a class="mono site-foot__cv" href="{prefix}assets/cv/Shahaden-Ali-CV.pdf" download="Shahaden-Ali-CV.pdf" type="application/pdf">Download CV ↓</a>
   <a class="mono" href="#top" data-top>Back to top ↑</a>
 </footer>
 <dialog class="lightbox" data-lightbox aria-label="Image viewer">
