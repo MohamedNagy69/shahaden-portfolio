@@ -212,7 +212,6 @@ def footer(prefix=""):
     return f"""<footer class="site-foot">
   <p class="mono">© 2026 {esc(D['name'])}</p>
   <p class="mono">Archive: {len(PROJECTS)} projects · {n_img} images</p>
-  <a class="mono site-foot__cv" href="{prefix}assets/cv/Shahaden-Ali-CV.pdf" download="Shahaden-Ali-CV.pdf" type="application/pdf">Download CV ↓</a>
   <a class="mono" href="#top" data-top>Back to top ↑</a>
 </footer>
 <dialog class="lightbox" data-lightbox aria-label="Image viewer">
@@ -386,6 +385,7 @@ def contact(prefix=""):
     <li><a href="{esc(c['instagram'])}" target="_blank" rel="noopener">Instagram ↗</a></li>
     <li><a href="tel:{tel}">{esc(c['phone'])}</a></li>
     <li><a href="https://wa.me/{tel.lstrip('+')}" target="_blank" rel="noopener">WhatsApp ↗</a></li>
+    <li><a href="assets/cv/Shahaden-Ali-CV.pdf" download="Shahaden-Ali-CV.pdf" type="application/pdf">CV ↓</a></li>
   </ul>
   <p class="contact__note serif">Open to freelance and full-time work — identities, key art, motion and 3D.</p>
 </section>"""
